@@ -150,7 +150,7 @@ rules:
 authority:
   decider_table: base
   deciders:
-    maintainers: {logins: [beauwilliams]}
+    maintainers: {logins: [beauwilliams, "urzuahq-agents[bot]"]}
   gates:
     - {type: adr, to: [Accepted, Rejected, Superseded], by: maintainers}
     - paths: [".claude", ".git-hooks", ".github/workflows", ".urzua/config.yaml", ".urzua/templates"]
