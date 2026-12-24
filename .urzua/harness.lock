@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "bundle_version": "0.5.1",
+  "adapters": [
+    "claude-code"
+  ],
+  "files": {
+    ".claude/commands/adr.md": "words-sha256:38958d1407498c66ac5b852996666d4faea4f491b79270bb0c6c5384365f8988",
+    ".claude/commands/amend.md": "words-sha256:f31193f45cd38a5f6a65ca18a984164fcbc3634f5071a0d5ca3333ae52ad968a",
+    ".claude/commands/done.md": "words-sha256:3e22c16a0aa8e9f8bb44398432a39af04cb75f083d62a10d4492c78db88bcae0",
+    ".claude/commands/repin.md": "words-sha256:f6d126259ec34cc84bebb8686517440cd3faa2cf02c84549f5961243da98e442",
+    ".claude/commands/reverify.md": "words-sha256:cd55067f5365066060f9be215de1877cce91887aae6b67f9da2a62ba551bc4cc",
+    ".claude/commands/spec.md": "words-sha256:a00b0413b349f93e6686fcf358b5251126d2e670e5c574f1d43a20420b675780",
+    ".claude/commands/waiver.md": "words-sha256:f8174a209c1107e56d4786f076aae0ebba4f71c80a9442651aa8e27a8813ea47"
+  },
+  "entries": [
+    {
+      "file": ".claude/settings.json",
+      "event": "PostToolUse",
+      "matcher": "AskUserQuestion",
+      "handler": "answer",
+      "hash": "sha256:e8be5e6a2f6decdc80b19de0bd661f7fa66d984c1bbc63dbc24399da2acd5be6"
+    },
+    {
+      "file": ".claude/settings.json",
+      "event": "PostToolUse",
+      "matcher": "Bash",
+      "handler": "post-command",
+      "hash": "sha256:ba0b654c360666db091d507da79be53cfc86149b9625efbd0fd25c565162aa9d"
+    },
+    {
+      "file": ".claude/settings.json",
+      "event": "PreToolUse",
+      "matcher": "AskUserQuestion",
+      "handler": "question",
+      "hash": "sha256:9e157805c73a3eafe253dd04ab17b7d7a5bf3ea3294feeb573f1d3f2fd482fad"
+    },
+    {
+      "file": ".claude/settings.json",
+      "event": "PreToolUse",
+      "matcher": "Write|Edit|MultiEdit|NotebookEdit|mcp__.*",
+      "handler": "edit",
+      "hash": "sha256:a0c1ce2c95443b360426d6ac083674fa2a86ce8591c9635fddc9a06cb9a42498"
+    },
+    {
+      "file": ".claude/settings.json",
+      "event": "SessionStart",
+      "handler": "session-start",
+      "hash": "sha256:84c20954388771432d98d5d7ea3d056b06df7719464070b4a53a5bf8c574237a"
+    }
+  ],
+  "blocks": [
+    {
+      "file": "AGENTS.md",
+      "hash": "words-sha256:68470c47b49bd3bd86e3db8ccb2598461f30f70b3cd9c45fd3f435c43a24b8ef"
+    }
+  ]
+}
