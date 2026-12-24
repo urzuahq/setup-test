@@ -110,12 +110,12 @@ record_types:
         - structural
         initial: '0.1'
 rules:
-  section.required: warn
+  section.required: error
   waiver.matches-nothing: warn
   diff.decider-required: error
-  header.required-fields: warn
-  pointer.resolution: warn
-  field.quality: warn
+  header.required-fields: error
+  pointer.resolution: error
+  field.quality: error
   field.pending: warn
   filename.title-consistency: warn
   relation.supersession-reciprocity: warn
@@ -142,8 +142,8 @@ rules:
   config.known-fields-declaration-missing: warn
   config.schema-version-outdated: warn
   filename.identity-pattern: warn
-  status.undeclared-value: warn
-  status.transition-allowed: warn
+  status.undeclared-value: error
+  status.transition-allowed: error
   status.unreachable-state: warn
   relation.supersession-status: error
   relation.cross-type-disallowed: warn
